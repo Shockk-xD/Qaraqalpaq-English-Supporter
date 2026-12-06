@@ -37,11 +37,18 @@ graph LR
 * **Multi-Language State Management:** Built a clean localization layer supporting seamless switching between Karakalpak, Uzbek, and Russian interfaces.
 
 ## 📸 Screenshots
-*(Replace the paths below with your actual screenshots uploaded to the `/screenshots` folder)*
 
 | Home & Lesson Selection | AI Tutor & Translation | Voice Practice & Feedback |
 | :---: | :---: | :---: |
-| ![Home Screen](screenshots/screen1.png) | ![AI Tutor](screenshots/screen2.png) | ![Voice Practice](screenshots/screen3.png) |
+| ![AI Tutor](screenshots/screen1.jpg) | ![Vocabulary](screenshots/screen5.jpg) | ![Flashcards](screenshots/screen9.jpg) |
+
+![](screenshots/screen2.jpg)
+![](screenshots/screen3.jpg)
+![](screenshots/screen4.jpg)
+![](screenshots/screen6.jpg)
+![](screenshots/screen7.jpg)
+![](screenshots/screen8.jpg)
+![](screenshots/screen10.jpg)
 
 ---
 
