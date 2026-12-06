@@ -42,10 +42,10 @@ graph LR
 | :---: | :---: | :---: |
 | ![AI Tutor](screenshots/screen1.jpg) | ![Vocabulary](screenshots/screen5.jpg) | ![Flashcards](screenshots/screen9.jpg) |
 
-![](screenshots/screen2.jpg)
+![](screenshots/screen6.jpg)
 ![](screenshots/screen3.jpg)
 ![](screenshots/screen4.jpg)
-![](screenshots/screen6.jpg)
+![](screenshots/screen2.jpg)
 ![](screenshots/screen7.jpg)
 ![](screenshots/screen8.jpg)
 ![](screenshots/screen10.jpg)
