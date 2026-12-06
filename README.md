@@ -1,0 +1,1 @@
+# Qaraqalpaq-English-Supporter
