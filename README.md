@@ -46,9 +46,9 @@ graph LR
 | :---: | :---: | :---: |
 | ![Settings](screenshots/screen6.jpg) | ![Translator](screenshots/screen2.jpg) | ![Tasks](screenshots/screen7.jpg) |
 
-| Other screenshots |
+| | | |
 | :---: | :---: | :---: |
-| ![](screenshots/screen3.jpg) | ![](screenshots/screen4.jpg) | ![](screenshots/screen8.jpg) |
+| ![Screen 3](screenshots/screen3.jpg) | ![Screen 4](screenshots/screen4.jpg) | ![Screen 8](screenshots/screen8.jpg) |
 
 ![](screenshots/screen10.jpg)
 
