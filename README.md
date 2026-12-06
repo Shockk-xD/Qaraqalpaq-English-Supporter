@@ -38,16 +38,18 @@ graph LR
 
 ## 📸 Screenshots
 
-| Home & Lesson Selection | AI Tutor & Translation | Voice Practice & Feedback |
+| Home & AI Tutor | Vocabulary | Flashcards |
 | :---: | :---: | :---: |
 | ![AI Tutor](screenshots/screen1.jpg) | ![Vocabulary](screenshots/screen5.jpg) | ![Flashcards](screenshots/screen9.jpg) |
 
-![](screenshots/screen6.jpg)
-![](screenshots/screen3.jpg)
-![](screenshots/screen4.jpg)
-![](screenshots/screen2.jpg)
-![](screenshots/screen7.jpg)
-![](screenshots/screen8.jpg)
+| Settings | Translator | Tasks |
+| :---: | :---: | :---: |
+| ![Settings](screenshots/screen6.jpg) | ![Translator](screenshots/screen2.jpg) | ![Tasks](screenshots/screen7.jpg) |
+
+| Other screenshots |
+| :---: |
+| ![](screenshots/screen3.jpg) | ![](screenshots/screen4.jpg) | ![](screenshots/screen8.jpg) |
+
 ![](screenshots/screen10.jpg)
 
 ---
